@@ -1,20 +1,20 @@
 {
-  "name": "riskfolio_lib",
-  "package": "riskfolio-lib",
-  "version": "1.0.0",
-  "title": "مكتبة riskfolio_lib — مكتبة riskfolio للغة APL للغة APL",
-  "description": "مكتبة riskfolio للغة APL. كلمات عربية للغة APL تلف حزمة riskfolio.",
-  "entry": "riskfolio_lib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "riskfolio-lib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "riskfolio_lib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-riskfolio_lib"
+ "name": "riskfolio_lib",
+ "package": "riskfolio-lib",
+ "version": "1.0.0",
+ "title": "مكتبة riskfolio_lib للغة APL",
+ "description": "مكتبة riskfolio للغة APL. كلمات عربية للغة APL تلف حزمة riskfolio.",
+ "entry": "riskfolio_lib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "riskfolio-lib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "riskfolio_lib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-riskfolio_lib"
 }
