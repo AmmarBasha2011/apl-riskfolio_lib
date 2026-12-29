@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة riskfolio_lib للغة APL
 
 مكتبة riskfolio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `riskfolio`.
